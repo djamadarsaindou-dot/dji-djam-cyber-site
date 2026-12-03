@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dji Djam Cyber — Numérique pour les petites entreprises et les associations à Mamoudzou</title>
-  <meta name="description" content="Dji Djam Cyber à Doujani Mtsapéré (Mamoudzou) : numérique pour les petites entreprises (site, démarches en ligne, marchés publics), dossiers de subvention, création d'associations, CV, démarches CAF/CSSM/ANTS, formation. En shimaore et en français. Tarif solidaire -50 %.">
+  <meta name="description" content="Dji Djam Cyber à Doujani Mtsapéré (Mamoudzou) : numérique et graphisme pour les petites entreprises (logo, affiches, site, démarches en ligne, marchés publics), dossiers de subvention, création d'associations, CV, démarches CAF/CSSM/ANTS, formation. En shimaore et en français. Tarif solidaire -50 %.">
   <meta name="keywords" content="Mayotte, Mamoudzou, médiation numérique, association, subvention, CV, CSSM, CAF, ANTS, France Travail, Doujani, Mtsapéré, shimaore">
   <meta property="og:title" content="Dji Djam Cyber — Le numérique, dans votre langue">
   <meta property="og:description" content="Médiation numérique, accompagnement des petites entreprises et des associations, insertion professionnelle à Mayotte, en shimaore et en français.">
@@ -177,8 +177,17 @@
     .stats > div > span { font-family: var(--mono); font-size: 12px; letter-spacing: 1px; color: var(--muted); text-transform: uppercase; }
 
     /* ================= PILIERS ================= */
-    .pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 56px; perspective: 1200px; }
+    .pillars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; margin-top: 56px; perspective: 1200px; }
+    @media (max-width: 1200px) { .pillars { grid-template-columns: repeat(3, 1fr); } }
     @media (max-width: 1000px) { .pillars { grid-template-columns: repeat(2, 1fr); } }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; }
+    @media (max-width: 900px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .gallery { grid-template-columns: 1fr; } }
+    .gallery figure { margin: 0; border-radius: 18px; overflow: hidden; }
+    .gallery img { display: block; width: 100%; height: 230px; object-fit: cover; object-position: top; background: #fff; }
+    .gallery figcaption { padding: 14px 16px; }
+    .gallery figcaption b { display: block; font-size: 15.5px; }
+    .gallery figcaption small { color: var(--muted); font-size: 13.5px; }
     @media (max-width: 560px) { .pillars { grid-template-columns: 1fr; } }
     .pillar { padding: 30px 26px; transform-style: preserve-3d; transition: transform .2s ease-out, border-color .3s; will-change: transform; }
     .pillar:hover { border-color: var(--line-2); }
@@ -334,6 +343,8 @@
       <nav class="nav" id="nav">
         <a href="#services">Services</a>
         <a href="#associations">Associations</a>
+        <a href="#services" data-tab="graphisme">Graphisme</a>
+        <a href="#realisations">Réalisations</a>
         <a href="#solidaire">Tarifs</a>
         <a href="#a-propos">À propos</a>
         <a class="nav-arcade" href="jeux/">🎮 Arcade</a>
@@ -354,7 +365,7 @@
           <span class="line"><span>votre emploi :</span></span>
           <span class="line"><span class="grad">on s'en occupe avec vous.</span></span>
         </h1>
-        <p class="lead">Médiation numérique, accompagnement des petites entreprises et des associations, insertion professionnelle — en shimaore et en français.</p>
+        <p class="lead">Médiation numérique, graphisme, accompagnement des petites entreprises et des associations, insertion professionnelle — en shimaore et en français, à Mayotte ou à distance.</p>
         <div class="ctas">
           <a class="btn btn-gold" href="tel:+262639406948">📞 06 39 40 69 48</a>
           <a class="btn btn-glass" href="#contact">Premier échange gratuit →</a>
@@ -391,7 +402,8 @@
         <div class="pillar glass spot tilt rv"><span class="num">01 /</span><div class="ico">🏛️</div><h3>Associations</h3><p>Création, statuts, dossiers de subvention et suivi des financeurs.</p><a href="#associations">→ notre méthode</a></div>
         <div class="pillar glass spot tilt rv"><span class="num">02 /</span><div class="ico">💼</div><h3>Emploi</h3><p>CV, lettre de motivation, LinkedIn, préparation aux entretiens.</p><a href="#services" data-tab="emploi">→ voir les tarifs</a></div>
         <div class="pillar glass spot tilt rv"><span class="num">03 /</span><div class="ico">🌐</div><h3>Démarches en ligne</h3><p>CSSM, CAF, Ameli, France Travail, ANTS : on vous accompagne.</p><a href="#services" data-tab="demarches">→ voir les tarifs</a></div>
-        <div class="pillar glass spot tilt rv"><span class="num">04 /</span><div class="ico">🎓</div><h3>Formations</h3><p>Ateliers et formations numériques pour associations et entreprises.</p><a href="#services" data-tab="formation">→ voir l'offre</a></div>
+        <div class="pillar glass spot tilt rv"><span class="num">04 /</span><div class="ico">🎨</div><h3>Graphisme</h3><p>Logos, affiches, cartes de visite, dépliants, mise en page. À Mayotte ou à distance.</p><a href="#services" data-tab="graphisme">→ voir les tarifs</a></div>
+        <div class="pillar glass spot tilt rv"><span class="num">05 /</span><div class="ico">🎓</div><h3>Formations</h3><p>Ateliers et formations numériques pour associations et entreprises.</p><a href="#services" data-tab="formation">→ voir l'offre</a></div>
       </div>
     </div>
   </section>
@@ -410,6 +422,7 @@
         <button class="tab active" data-tab="associations">🏛️ Associations</button>
         <button class="tab" data-tab="emploi">💼 Emploi</button>
         <button class="tab" data-tab="demarches">🌐 Démarches</button>
+        <button class="tab" data-tab="graphisme">🎨 Graphisme</button>
         <button class="tab" data-tab="formation">🎓 Formation</button>
       </div>
 
@@ -468,6 +481,24 @@
           </ul>
         </div>
 
+        <div class="panel glass glow-border" id="tab-graphisme">
+          <div>
+            <span class="tag">Graphisme & édition</span>
+            <h3>Des supports soignés, prêts à imprimer</h3>
+            <p class="desc">Logo, affiche, carte de visite, dépliant, visuels pour les réseaux sociaux, mise en forme de vos documents. À Mayotte ou à distance, partout en France : tout se fait en ligne, des fichiers prêts pour l'imprimeur.</p>
+            <a class="btn btn-blue btn-sm" href="#realisations">Voir des réalisations</a>
+          </div>
+          <ul class="prices">
+            <li><span>Logo avec kit de fichiers (couleurs, typographies)</span><b>240 €</b></li>
+            <li><span>Carte de visite (recto verso)</span><b>40 €</b></li>
+            <li><span>Flyer</span><b>60 €</b></li>
+            <li><span>Affiche A4 / A3</span><b>85 € / 100 €</b></li>
+            <li><span>Dépliant 3 volets</span><b>195 €</b></li>
+            <li><span>Visuel pour les réseaux sociaux</span><b>25 €</b></li>
+            <li><span>Mise en forme d'un document Word (minimum 30 €)</span><b>6 €/page</b></li>
+          </ul>
+        </div>
+
         <div class="panel glass glow-border" id="tab-formation">
           <div>
             <span class="tag">Formation & ateliers</span>
@@ -485,6 +516,32 @@
       </div>
 
       <div class="note glass rv">✏️ <strong>Secrétariat à façon :</strong> photocopie, impression, plastification, mise en page, archivage électronique — sur demande.</div>
+    </div>
+  </section>
+
+  <!-- ====== REALISATIONS ====== -->
+  <section class="section" id="realisations">
+    <div class="wrap">
+      <div class="rv">
+        <span class="tag">Réalisations</span>
+        <h2 class="title">Quelques exemples<br><span class="grad">de nos créations.</span></h2>
+        <p class="intro">Cartes, infographies, imprimés et documents conçus par Dji Djam Cyber. Ces exemples sont des maquettes de démonstration : les noms et les chiffres qui y figurent servent d'illustration.</p>
+      </div>
+      <div class="gallery">
+        <figure class="glass rv"><img src="realisations/r05.jpg" alt="Carte de la ressource en eau" loading="lazy"><figcaption><b>Carte de la ressource en eau</b><small>Infographie et carte</small></figcaption></figure>
+        <figure class="glass rv"><img src="realisations/r14.jpg" alt="Carte des risques d'une commune" loading="lazy"><figcaption><b>Carte des risques d'une commune</b><small>Infographie et carte</small></figcaption></figure>
+        <figure class="glass rv"><img src="realisations/r15.jpg" alt="Carte d'un bassin versant" loading="lazy"><figcaption><b>Carte d'un bassin versant</b><small>Infographie et carte</small></figcaption></figure>
+        <figure class="glass rv"><img src="realisations/r12.jpg" alt="Jeu de cartes pédagogique" loading="lazy"><figcaption><b>Jeu de cartes pédagogique</b><small>Petit imprimé</small></figcaption></figure>
+        <figure class="glass rv"><img src="realisations/r13.jpg" alt="Panneau de chantier" loading="lazy"><figcaption><b>Panneau de chantier</b><small>Grand format</small></figcaption></figure>
+        <figure class="glass rv"><img src="realisations/r17.jpg" alt="Fiche de consignes" loading="lazy"><figcaption><b>Fiche de consignes</b><small>Document</small></figcaption></figure>
+        <figure class="glass rv"><img src="realisations/r19.jpg" alt="Graphique de données publiques" loading="lazy"><figcaption><b>Graphique de données publiques</b><small>Infographie</small></figcaption></figure>
+        <figure class="glass rv"><img src="realisations/r20.jpg" alt="Page de chiffres clés" loading="lazy"><figcaption><b>Page de chiffres clés</b><small>Infographie</small></figcaption></figure>
+        <figure class="glass rv"><img src="realisations/r21.jpg" alt="Planning illustré" loading="lazy"><figcaption><b>Planning illustré</b><small>Infographie</small></figcaption></figure>
+      </div>
+      <div class="asso-cta glass glow-border rv">
+        <p><b>Un projet ?</b> Envoyez-nous votre besoin : devis gratuit, travail à distance possible partout en France.</p>
+        <a class="btn btn-gold" href="#contact">Demander un devis</a>
+      </div>
     </div>
   </section>
 
@@ -520,7 +577,7 @@
       <div class="rv">
         <span class="tag">Petites entreprises</span>
         <h2 class="title">Le numérique,<br><span class="grad">au service de votre activité.</span></h2>
-        <p class="intro">Artisans, commerçants, restaurateurs, entreprises du bâtiment : nous venons chez vous et nous mettons en place des outils simples, que vous pourrez reprendre seuls.</p>
+        <p class="intro">Artisans, commerçants, restaurateurs, entreprises du bâtiment : nous venons chez vous, ou nous travaillons à distance, et nous mettons en place des outils simples, que vous pourrez reprendre seuls.</p>
       </div>
       <div class="timeline">
         <div class="step rv"><div class="dot">01</div><h3>Être visible en ligne</h3><p>Site internet simple, fiche d'établissement, pages de réseaux sociaux, messagerie professionnelle avec catalogue.</p></div>
@@ -617,6 +674,7 @@
               <option>Association / subvention</option>
               <option>CV / emploi</option>
               <option>Démarche en ligne</option>
+              <option>Graphisme / mise en page</option>
               <option>Formation / atelier</option>
               <option>Autre</option>
             </select>
@@ -645,6 +703,7 @@
             <li><a href="#services">Emploi</a></li>
             <li><a href="#services">Démarches en ligne</a></li>
             <li><a href="#services">Formations</a></li>
+            <li><a href="#realisations">Graphisme & réalisations</a></li>
             <li><a href="jeux/">🎮 Arcade</a></li>
           </ul>
         </div>
